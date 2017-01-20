@@ -1,1 +1,1 @@
-[Takaisin](wiki)
+[Takaisin](Home)
