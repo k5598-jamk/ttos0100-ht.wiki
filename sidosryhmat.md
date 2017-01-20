@@ -1,3 +1,3 @@
-# Sidosryhmät
+# Sidosryhmät ja profiilikuvaukset
 
 dummy
