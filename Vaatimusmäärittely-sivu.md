@@ -3,9 +3,9 @@
 
 ## Sisällysluettelo
 
-* [Asiakastarina](https://github.com/k5598-jamk/ttos0100-ht/wiki/Vaatimusm%C3%A4%C3%A4rittely-sivu#asiakastarina)
-* [Sidosryhmät ja profiilikuvaukset]()
-* [Sidosryhmäkuva]()
+* [Asiakastarina](#asiakastarina)
+* [Sidosryhmät ja profiilikuvaukset](sidosryhmat)
+* [Sidosryhmäkuva](sidosryhmakuva)
 * [Asiakaspolku]()
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
@@ -19,8 +19,9 @@
 
 ## Johdatus
 
-Lintupönttötehtaan järjestelmät ovat tulleet pisteeseen, jossa on herännyt asiakastarve päivittää järeämpiin pois iänikuisesta excelin pyörittämisestä.
+Linnunpönttötehtaan* järjestelmät ovat tulleet pisteeseen, jossa on herännyt asiakastarve päivittää järeämpiin pois iänikuisesta excelin pyörittämisestä.
 
+*[Knorrien linnunpönttötehdas](https://github.com/knorrie/network-examples)
 ### Palvelukuvaus
 
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
